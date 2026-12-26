@@ -1,0 +1,32 @@
+[
+{
+  "directory": "C:/Users/kriperlol/Desktop/kurs_3_sem/build-release",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/AlgBoyerMooreCore.dir/includes_CXX.rsp -O3 -DNDEBUG -std=c++14 -o CMakeFiles\\AlgBoyerMooreCore.dir\\BoyerMoore.cpp.obj -c C:\\Users\\kriperlol\\Desktop\\kurs_3_sem\\code\\BoyerMoore.cpp",
+  "file": "C:/Users/kriperlol/Desktop/kurs_3_sem/code/BoyerMoore.cpp",
+  "output": "CMakeFiles/AlgBoyerMooreCore.dir/BoyerMoore.cpp.obj"
+},
+{
+  "directory": "C:/Users/kriperlol/Desktop/kurs_3_sem/build-release",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/AlgBoyerMooreTests.dir/includes_CXX.rsp -O3 -DNDEBUG -std=c++14 -o CMakeFiles\\AlgBoyerMooreTests.dir\\tests\\test_main.cpp.obj -c C:\\Users\\kriperlol\\Desktop\\kurs_3_sem\\code\\tests\\test_main.cpp",
+  "file": "C:/Users/kriperlol/Desktop/kurs_3_sem/code/tests/test_main.cpp",
+  "output": "CMakeFiles/AlgBoyerMooreTests.dir/tests/test_main.cpp.obj"
+},
+{
+  "directory": "C:/Users/kriperlol/Desktop/kurs_3_sem/build-release",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/AlgBoyerMooreTests.dir/includes_CXX.rsp -O3 -DNDEBUG -std=c++14 -o CMakeFiles\\AlgBoyerMooreTests.dir\\tests\\test_boyer_moore.cpp.obj -c C:\\Users\\kriperlol\\Desktop\\kurs_3_sem\\code\\tests\\test_boyer_moore.cpp",
+  "file": "C:/Users/kriperlol/Desktop/kurs_3_sem/code/tests/test_boyer_moore.cpp",
+  "output": "CMakeFiles/AlgBoyerMooreTests.dir/tests/test_boyer_moore.cpp.obj"
+},
+{
+  "directory": "C:/Users/kriperlol/Desktop/kurs_3_sem/build-release",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DALGBM_TEST_EXECUTABLE=\\\"C:/Users/kriperlol/Desktop/kurs_3_sem/build-release/AlgBoyerMooreTests.exe\\\" @CMakeFiles/AlgBoyerMoore.dir/includes_CXX.rsp -O3 -DNDEBUG -std=c++14 -o CMakeFiles\\AlgBoyerMoore.dir\\main.cpp.obj -c C:\\Users\\kriperlol\\Desktop\\kurs_3_sem\\code\\main.cpp",
+  "file": "C:/Users/kriperlol/Desktop/kurs_3_sem/code/main.cpp",
+  "output": "CMakeFiles/AlgBoyerMoore.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/kriperlol/Desktop/kurs_3_sem/build-release",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DALGBM_TEST_EXECUTABLE=\\\"C:/Users/kriperlol/Desktop/kurs_3_sem/build-release/AlgBoyerMooreTests.exe\\\" @CMakeFiles/AlgBoyerMoore.dir/includes_CXX.rsp -O3 -DNDEBUG -std=c++14 -o CMakeFiles\\AlgBoyerMoore.dir\\MainWindow.cpp.obj -c C:\\Users\\kriperlol\\Desktop\\kurs_3_sem\\code\\MainWindow.cpp",
+  "file": "C:/Users/kriperlol/Desktop/kurs_3_sem/code/MainWindow.cpp",
+  "output": "CMakeFiles/AlgBoyerMoore.dir/MainWindow.cpp.obj"
+}
+]

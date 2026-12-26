@@ -1,0 +1,2 @@
+C:\msys64\ucrt64\bin\ar.exe qc libAlgBoyerMooreCore.a CMakeFiles/AlgBoyerMooreCore.dir/BoyerMoore.cpp.obj
+C:\msys64\ucrt64\bin\ranlib.exe libAlgBoyerMooreCore.a
